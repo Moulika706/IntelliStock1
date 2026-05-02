@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+xgboost
+scikit-learn
+pandas
+numpy
+rapidfuzz
+joblib
+pydantic
+motor
+python-dotenv
